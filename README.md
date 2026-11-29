@@ -6,9 +6,6 @@
 
 <img align="right" height="170" src="https://giffiles.alphacoders.com/211/211791.gif" />
 
-- 💬 Ask me about **Go | C++ | Backend Services | Real-Time Video Pipelines**
-- 🌐 Portfolio: [profile.shubhanshusaraf.tech](https://profile.shubhanshusaraf.tech)
-
 <div align="left">
   <a href="mailto:shubhanshusaraf0@gmail.com" target="_blank" style="text-decoration: none;">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=9e0814&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo" />
